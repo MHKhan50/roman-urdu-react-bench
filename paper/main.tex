@@ -15,7 +15,7 @@
 \small $^{2}$Physiotherapist, Glasgow, United Kingdom\\
 \small Correspondence: \href{mailto:muzammal@masmatixinnovations.co.uk}{muzammal@masmatixinnovations.co.uk}\\
 \small ORCID: M.\ Hussain \href{https://orcid.org/0009-0001-2570-5686}{0009-0001-2570-5686}, M.\ Khalid \href{https://orcid.org/0009-0004-3298-5876}{0009-0004-3298-5876}}
-\date{\small November 2026}
+\date{\small December 2026}
 
 \begin{document}
 \maketitle
@@ -57,7 +57,7 @@ Companion studies test small local models drafting physiotherapy notes from Roma
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{figures/fig_accuracy.png}
-\caption{Accuracy (lenient) with Wilson 95\% intervals, 96 items per bar. Left: database in the prompt. Right: ReAct with an English worked example.}
+\caption{Accuracy (lenient) with Wilson 95\% intervals, 96 items per bar (95 for Qwen2.5 3B in Roman Urdu with ReAct, where one run did not complete). Left: database in the prompt. Right: ReAct with an English worked example.}
 \label{fig:acc}
 \end{figure}
 
@@ -75,7 +75,7 @@ Llama 3.1 8B & 87.5 & 65.6 & 62.5 & $-21.9$ [$-32.3$, $-11.5$] & 87.5 / 64.6 / 6
 Qwen2.5 7B & 87.5 & 88.5 & 81.2 & $+1.0$ [$-6.2$, $+7.3$] & 85.4 / 87.5 / 81.2 \\
 \bottomrule
 \end{tabular}}
-\caption{ReAct with an English worked example: lenient accuracy (\%) by form, the paired difference in percentage points, and strict accuracy (last number in the answer must match). Strict and lenient scores differ by at most 2.1 points here.}
+\caption{ReAct with an English worked example: lenient accuracy (\%) by form, the paired difference in percentage points, and strict accuracy (last number in the answer must match). Strict and lenient scores differ by at most 2.1 points here. Qwen2.5 3B in Roman Urdu has 95 items (one run did not complete); its paired difference uses those 95 items, so it is not exactly the difference of the two columns.}
 \label{tab:main}
 \end{table}
 
