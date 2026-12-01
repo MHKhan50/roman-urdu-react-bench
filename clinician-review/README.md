@@ -1,6 +1,6 @@
 # Clinician review of the items
 
-**Reviewer:** Maryam Khalid, physiotherapist (Doctor of Physical Therapy), November 2026, after the model runs. She is married to the author.
+**Reviewer:** Maryam Khalid, physiotherapist (Doctor of Physical Therapy), November 2026, after the model runs. She is a co-author.
 
 **What she checked:** the 48 items of name set A in all three forms (English, Roman Urdu, chat spelling) against the clinic records, one row per item, Y/N for four questions, plus a comment in her own words. The sheet showed the expected answer. Name set B (same numbers, other names) was not reviewed.
 
