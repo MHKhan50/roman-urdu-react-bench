@@ -2,6 +2,7 @@
 
 [![Preprint](https://img.shields.io/badge/preprint-10.5281%2Fzenodo.24045043-blue)](https://doi.org/10.5281/zenodo.24045043)
 [![Software](https://img.shields.io/badge/software-10.5281%2Fzenodo.24044983-blue)](https://doi.org/10.5281/zenodo.24044983)
+[![tests](https://github.com/MHKhan50/roman-urdu-react-bench/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/roman-urdu-react-bench/actions/workflows/tests.yml)
 
 Code, items and results for the paper *Roman Urdu Input Costs Small Local ReAct Agents up to 35 Accuracy Points: A Paired Benchmark on Clinic Questions* (preprint: [doi:10.5281/zenodo.24045043](https://doi.org/10.5281/zenodo.24045043); LaTeX source in [`paper/`](paper/)).
 
