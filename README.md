@@ -117,6 +117,11 @@ A physiotherapist checked the 48 items of name set A after the runs: all expecte
   next to it.
 - The tools and system prompt are in English in every condition.
 
+## Datasets, models and demos
+
+- Dataset (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/roman-urdu-react-agent-clinic-qa-trajectories>
+- Dataset (Hugging Face): <https://huggingface.co/datasets/MHkhan50/roman-urdu-react-clinic-qa>
+
 ## Citation
 ```bibtex
 @misc{hussain2026romanurdu,
