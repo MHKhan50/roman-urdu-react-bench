@@ -62,7 +62,7 @@ python analysis.py                       # tables and figures, no model needed
 ## Outputs
 - `results/runs.jsonl`: every call with the question, answer, scores, tool calls, translation and full transcript.
 - `results/tables.md`, `results/results.json`: accuracy with intervals, paired differences, error types.
-- `results/fig_accuracy.png`, `results/fig_template_gap.png`.
+- `results/fig_accuracy.png`, `results/fig_template_gap.png`, `results/fig_methods_roman_urdu.png`, `results/fig_error_types.png`.
 
 ## Results
 Full run on 5-6 Nov 2026: 3,838 calls over four models. All tables are in
@@ -91,6 +91,18 @@ ReAct with the English example, Roman Urdu (common spelling) against English on 
 
 ![Accuracy by model, method and form](results/fig_accuracy.png)
 ![Roman Urdu gap by question type](results/fig_template_gap.png)
+
+![Four methods on Roman Urdu questions against English ReAct](results/fig_methods_roman_urdu.png)
+
+*Roman Urdu (common spelling), 96 items per bar; the dashed line is the same model with English questions and
+ReAct. For llama3.2:3b and llama3.1:8b a Roman Urdu example or translating first recovers much of the gap; for
+qwen2.5:3b no method gets close to its English score; qwen2.5:7b has no gap to close.*
+
+![Wrong operators and skipped lookups by question form](results/fig_error_types.png)
+
+*ReAct with the English example. With English questions no model used a wrong operator, and only qwen2.5:3b skipped
+lookups (4.2%). Both errors appear with Roman Urdu: llama3.2:3b used the wrong operator in 12.5% of common-spelling
+questions. `python plot_extra.py`.*
 
 My notes on the run are in [`NOTES.md`](NOTES.md).
 
